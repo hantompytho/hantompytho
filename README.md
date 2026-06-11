@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Alex 👋
 
-<!--
-**hantompytho/hantompytho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Software Engineer focused on Backend Development, Full Stack Applications and AI Integration.
 
-Here are some ideas to get you started:
+I build practical software solutions combining reliable backend systems, databases and modern technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 💻 Trained Software Developer (Fachinformatiker für Anwendungsentwicklung IHK)
+- 🧠 Background in Artificial Intelligence
+- 🔧 Experience building business applications and automation systems
+- 🇨🇭 Based in Switzerland
+
+
+## 🛠 Tech Stack
+
+### Backend
+Java • PHP/Laravel • C# • REST APIs • SQL
+
+### Frontend
+TypeScript • JavaScript • SAP Fiori/UI5 • HTML/CSS
+
+### Databases
+MySQL • MongoDB • Oracle
+
+### Tools
+Docker • Linux • Git
+
+### AI/Data
+Python • Machine Learning Basics • Data Analysis
+
+
+## Featured Projects
+
+### 🚗 Automated Price Intelligence Platform
+
+Business application for automated competitor price monitoring.
+
+Features:
+- Automated price analysis
+- REST APIs
+- Database integration
+- Monitoring of 82,000+ BMW spare parts
+
+
+### 🤖 Enterprise AI Document Platform
+
+Coming soon.
+
+Spring Boot application combining enterprise backend development with AI integration.
+
+
+## Contact
+
+LinkedIn: www.linkedin.com/in/alex-petró-117935272
